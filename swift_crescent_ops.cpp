@@ -40,9 +40,3 @@ void compute_hofstadter_female_male() {
     int difference = female[n] - male[n];
     (void)difference;
 }
-
-void max_of_two() {
-    int a = 33, b = 57;
-    int m = (a > b) ? a : b;
-    (void)m;
-}

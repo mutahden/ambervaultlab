@@ -4,4 +4,3 @@
 void polygon_centroid_scaled();
 void remove_duplicates_sorted();
 void compute_hofstadter_female_male();
-void max_of_two();

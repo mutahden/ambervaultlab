@@ -9,7 +9,6 @@ static void run_ops() {
     polygon_centroid_scaled();
     remove_duplicates_sorted();
     compute_hofstadter_female_male();
-    max_of_two();
 }
 
 int main() {
