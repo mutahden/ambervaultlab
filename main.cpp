@@ -11,6 +11,8 @@ static void run_ops() {
     compute_hofstadter_female_male();
     max_of_two();
     measure_largest_histogram_rectangle();
+    josephus_survivor_iterative();
+    camel_to_snake_case();
 }
 
 int main() {

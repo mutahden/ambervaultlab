@@ -64,3 +64,42 @@ void measure_largest_histogram_rectangle() {
     int result = best_area;
     (void)result;
 }
+
+void josephus_survivor_iterative() {
+    int n = 41, k = 3;
+    int survivor = 0;
+    for (int size = 2; size <= n; ++size) survivor = (survivor + k) % size;
+    int counted = 0;
+    std::vector<bool> alive(static_cast<std::size_t>(n), true);
+    int pos = -1;
+    while (counted < n - 1) {
+        int hops = 0;
+        while (hops < k) {
+            pos = (pos + 1) % n;
+            if (alive[pos]) hops++;
+        }
+        alive[pos] = false;
+        counted++;
+    }
+    int remaining = 0;
+    for (int i = 0; i < n; ++i) if (alive[i]) remaining = i;
+    int result = survivor == remaining ? survivor : -1;
+    (void)result;
+}
+
+void camel_to_snake_case() {
+    std::string camel = "parseHttpResponseHeader";
+    std::string snake;
+    for (std::size_t i = 0; i < camel.size(); ++i) {
+        char c = camel[i];
+        if (c >= 'A' && c <= 'Z') {
+            if (i > 0) snake.push_back('_');
+            snake.push_back(static_cast<char>(c + 32));
+        } else {
+            snake.push_back(c);
+        }
+    }
+    std::size_t underscores = 0;
+    for (char c : snake) if (c == '_') ++underscores;
+    (void)underscores;
+}
