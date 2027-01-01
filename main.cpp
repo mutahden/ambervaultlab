@@ -9,6 +9,8 @@ static void run_ops() {
     polygon_centroid_scaled();
     remove_duplicates_sorted();
     compute_hofstadter_female_male();
+    max_of_two();
+    measure_largest_histogram_rectangle();
 }
 
 int main() {
